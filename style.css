@@ -171,3 +171,11 @@ html, body {
   line-height: 1.5;
   text-align: left;      
 }
+
+.home-page .header-container {
+  margin-bottom: 150px; 
+}
+
+.home-page .bookshelf-description {
+  margin-top: 150px;    
+}
