@@ -14,8 +14,9 @@ async function setup() {
   createCanvas(400, 400);
   angleMode(DEGREES);  
   rectMode(CENTER);
+  textFont('Minecraft');
 
-  myFont = await loadFont("Minecraft.ttf");
+  myFont = await ("Minecraft.ttf");
 
   chosenTitle = random(verbs);
     

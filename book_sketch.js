@@ -15,12 +15,12 @@ let myFont;
 async function setup() {
   createCanvas(400, 400); 
 
-  myFont = await loadFont("Minecraft.ttf");
+  myFont = await("Minecraft.ttf");
 
   textSize(16);
   textAlign(CENTER, CENTER);
   rectMode(CENTER);
-  textFont(myFont);
+  textFont('Minecraft');
 
   let currentX = 30;
   let currentY = 45;

@@ -9,9 +9,10 @@ async function setup() {
   createCanvas(400, 400);  
   angleMode(DEGREES);     
   textAlign(CENTER, CENTER);
+  textFont('Minecraft');
 
 
-  myFont = await loadFont("Minecraft.ttf");
+  myFont = await ("Minecraft.ttf");
 
   // random bead placement
   for (let i = 0; i < letters.length; i = i + 1) {
