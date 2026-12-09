@@ -172,6 +172,24 @@ html, body {
   text-align: left;      
 }
 
+.header-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  margin-bottom: 30px; 
+}
+
+.bookshelf-description {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+  color: #222222;
+  margin-top: 40px;    
+  margin-bottom: 30px;
+  line-height: 1.5;
+  text-align: left;      
+}
+
 .home-page .header-container {
   margin-bottom: 150px; 
 }
