@@ -1,0 +1,173 @@
+@font-face {
+  font-family: "PixelBook";
+  src: url("Assets/PixelBook-awGR.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: 'Minecraft';
+  src: url('Assets/Minecraft.ttf') format('truetype');
+}
+  
+html {
+  background-image: url('Assets/polkadot.png');
+  background-repeat: repeat; 
+  background-size: 100px 100px;
+}
+
+html, body {
+  margin: auto;
+  padding: 0;
+  font-family: "PixelBook", "Impact", sans-serif;
+  font-size: 16px;
+  width: 800px;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  margin-bottom: 150px;
+}
+
+.header-container h1 {
+  margin: 0;
+  padding: 0;
+  font-family: "PixelBook", "Impact", sans-serif;
+}
+
+.header-container a {
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  font-family: "PixelBook", "Impact", sans-serif;
+  font-size: 32px;
+  white-space: nowrap;
+}
+
+.word-red {
+  color: #CC0000; 
+}
+
+.word-green {
+  color: #008000; 
+}
+
+.word-blue {
+  color: #0000CC; 
+}
+
+.word-red:visited { color: #CC0000; }
+.word-green:visited { color: #008000; }
+.word-blue:visited { color: #0000CC; }
+
+.header-line {
+  flex-grow: 1;
+  height: 1px;
+  background-color: #808080; 
+}
+
+
+#bookshelf {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-end; 
+  margin: 40px auto;
+  width: 100%;
+  border-bottom: 6px solid #4a3b32; 
+  gap: 3px; 
+}
+
+.book {
+  margin-left: 2px;  
+  margin-right: 2px;
+}
+
+.book2 {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.book-image {
+  display: block;
+  object-fit: cover;
+  border-radius: 0px;
+  transition: transform 0.2s ease;
+}
+
+.book-image:hover {
+  transform: translateY(-8px);
+}
+
+/* book 1: */
+.book:nth-child(1) .book-image {
+  width: 32px;
+  height: 145px;
+}
+
+/* book 2: */
+.book:nth-child(2) .book-image {
+  width: 50px;
+  height: 220px;
+}
+
+/* book 3: */
+.book:nth-child(3) .book-image {
+  width: 38px;
+  height: 230px;
+}
+
+/* book 4: */
+.book:nth-child(4) .book-image {
+  width: 65px;
+  height: 180px;
+}
+
+/* book 5: */
+.book:nth-child(5) .book-image {
+  width: 85px;
+  height: 155px;
+}
+
+/* book 6:  */
+.book:nth-child(6) .book-image {
+  width: 42px;
+  height: 245px;
+}
+
+/* book 7: */
+.book:nth-child(7) .book-image {
+  width: 48px;
+  height: 170px;
+}
+
+/* book 8: */
+.book:nth-child(8) .book-image {
+  width: 60px;
+  height: 210px;
+}
+
+/* book 9: */
+.book:nth-child(9) .book-image {
+  width: 44px;
+  height: 240px;
+}
+
+/* book 10: */
+.book:nth-child(10) .book-image {
+  width: 52px;
+  height: 195px;
+}
+
+.bookshelf-description {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+  color: #222222;
+  margin-top: 150px;       
+  margin-bottom: 30px;
+  line-height: 1.5;
+  text-align: left;      
+}
