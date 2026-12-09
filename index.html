@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.2/dist/p5.sound.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="utf-8" />
+<title>Poetic Shelf</title>
+  </head>
+  <body>
+    <script>
+  function toggleBeatlesMusic(event) {
+    event.preventDefault();
+    const music = document.getElementById("beatlesSong");
+
+    if (music.paused) {
+      music.play().catch(error => {
+        console.log("Playback error:", error);
+      });
+    } else {
+      music.pause();
+    }
+  }
+</script>
+
+   <div class="header-container">
+  <h1>
+    <a href="index.html" class="word-red">Poetry</a>
+    <a href="index.html" class="word-green">Bookshelf</a>
+    <a href="index.html" class="word-blue">Archive</a>
+  </h1>
+  <div class="header-line"></div>
+</div>
+
+    <div id = "bookshelf">
+    <div class="book">
+  <a href="#" onclick="toggleBeatlesMusic(event)">
+    <img class="book-image" src="Assets/beatles_album.png" alt="Collection of Beatles albums in a box">
+        </a>
+    </div>
+      <div class="book">
+       <a href="https://xitlalydom1-sudo.github.io/colocha/">
+        <img class="book-image" src="Assets/diary.jpeg" alt="Spine of personal diary">
+        </a>
+   </div>
+      <div class = "book">
+        <a href="book.html">
+          <img class = "book-image" src="Assets/ways_of_seeing.png" alt="Spine of book The Ways of Seeing by John Berger">
+        </a>
+      </div>
+      <div class = "book">
+        <a href="https://codeandmediaart.vinnyroca.info/">
+          <img class = "book-image" src="Assets/cyber_feminism.jpg" alt="Spine of book Cyberfeminism by Mindy Sue">
+        </a>
+      </div>
+      <div class = "book">
+        <a href="bracelet.html">
+          <img class = "book-image" src="Assets/drawer.png" alt="Wooden box with various drawers containing beads and strings for bracelet making">
+        </a>
+      </div>
+  <div class="book">
+    <a href="https://www.google.com">
+      <img class="book-image" src="Assets/oxford.png" alt="Spine of book The Oxford English Dictionary">
+    </a>
+  </div>
+  <div class="book">
+    <a href="https://catadoodle.github.io/website/">
+      <img class="book-image" src="Assets/narnia_cover.jpeg" alt="Book spines of The Chronicles of Narnia series by C.S. Lewis">
+    </a>
+  </div>
+  <div class="book">
+    <a href="grace.html">
+      <img class="book-image" src="Assets/family_frame.png" alt="Picture frame with family photos">
+    </a>
+  </div>
+  <div class="book">
+    <a href="cereal.html">
+      <img class="book-image" src="Assets/cheerios.png" alt="Personal Journal">
+    </a>
+  </div>
+  <div class="book">
+    <a href="">
+      <img class="book-image" src="Assets/watch.png" alt="Long wooden watch for displaying time">
+    </a>
+  </div>
+</div>
+
+<audio id="beatlesSong" src="Assets/beatles_song.mp3" loop></audio>
+
+
+<p class="bookshelf-description">
+  Arrangements of specific words or languages within personal mundane items in my life can spark unexpected <a href="https://www.poetryfoundation.org/poems/browse" class="poetry-link">poetry</a>.
+</p>
+
+
+    </div>
+    <!-- <div>
+      <img src="Assets/bookshelf.jpg" alt="Image of wall mounted bookshelf with cereal boxes, bracelet organizer, and series of books">
+    </div> -->
+
+    <!--<div class="test_div">
+      <p> Every morning, Grace’s dad would pour milk over cereal or cereal over milk. What was left behind were floating letters of soggy cereal and her dad’s desire for Grace to eat breakfast before going to school. Grace would stare down at the cereal, playing around with her food, discovering that they too had a voice that spoke to her in a different way.
+</p> 
+<p>  While Grace reads books, there are words or phrases that capture her eye. She usually highlights or circles them in hopes of remembering them and not leaving a single one behind. In her classes, she would make blackout poetry with them, erasing words instead of keeping them to create a hidden message for others to see.
+</p>
+ <p> Grace’s hobby includes bracelet making for her loved ones. Each strand of string contains her attachment to those who will be wearing the bracelet, and the carefully curated beads are chosen to display ownership and belonging. Initials, names, or abbreviations, these short condensed letters evoke a deeper sense of intimacy and knowing behind the communicated story.
+</p>
+    </div>
+
+   <!-- <main>
+      <script src="sketch.js"></script>
+    </main>
+
+  <!-- //<iframe width="560" height="315" src="https://www.youtube.com/embed/CHdud9km7bQ?si=6IcM-p10ypezWpRR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </body>
+</html>
